@@ -6,4 +6,9 @@ RESOLUTION = (1024,768)
 pygame.display.set_mode((RESOLUTION))
 
 while True:
-    pass
+    events = pygame.event.get()
+    for events in events:
+        if event.type == pygame.QUIT:
+            exit()
+
+ 
