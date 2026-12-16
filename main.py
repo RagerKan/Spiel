@@ -2,12 +2,13 @@ import pygame
 
 pygame.init()
 
+# Fenster
 RESOLUTION = (1024,768)
-pygame.display.set_mode((RESOLUTION))
-fenster = pygame
+fenster = pygame.display.set_mode((RESOLUTION))
+
 
 # Game Loop
-while True 
+while True:
 
 # Event handler
     for event in pygame.event.get():
